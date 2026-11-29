@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hello, I'm Carlos.
 
-<!--
-**ucckevin/ucckevin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT Administrator based in Angola, working at Universidade Cuíto Cuanavale.
 
-Here are some ideas to get you started:
+My interests lie in open-source technologies, Linux, system administration, cybersecurity, cloud infrastructure, and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring new ideas, experimenting with technologies, and building practical solutions. Always learning, always building.
+
+### Areas of Interest
+- Open Source & Software Development
+- Linux & System Administration
+- Cybersecurity & Infrastructure
+- Cloud Computing & DevOps
+- Automation & Emerging Technologies
+
+🌐 [Universidade Cuíto Cuanavale](https://univecc.net)
